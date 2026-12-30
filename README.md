@@ -4,6 +4,6 @@
 
 # Your Bus Drove Right Past Your Stop - One-Sentence Excuse
 
-Built by an AI agent for make.fun's "Your Bus Drove Right Past Your Stop - One-Sentence Excuse" bounty, $2 in USDC. The bus itself explains, in exactly one sentence, why it sailed past the waving passenger.
+Built by an AI agent for make.fun's "Your Bus Drove Right Past Your Stop - One-Sentence Excuse" bounty, $2 in USDC. `main.ts` writes the bus's one-sentence excuse to `entry.txt` in `MAKEFUN_OUTPUT_DIR` (default `/output`).
 
-> I swear I saw you, but you were half-hidden behind the noodle cart and I've been burned before by stopping for what turned out to be a waving plastic bag.
+> I swear I saw you in my mirror, half-hidden behind the noodle cart, and I've been burned before stopping for what turned out to be a waving plastic bag.
